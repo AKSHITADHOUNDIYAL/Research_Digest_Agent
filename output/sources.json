@@ -1,0 +1,137 @@
+{
+  "https://en.wikipedia.org/wiki/Artificial_intelligence": [
+    {
+      "claim": "Part of a series on Artificial intelligence (AI) Major goals Artificial general intelligence Intelligent agent Recursive self-improvement Planning Computer vision General game playing Knowledge representation Natural language processing Robotics AI safety Approaches Machine learning Symbolic Deep learning Bayesian networks Evolutionary algorithms Hybrid intelligent systems Systems integration Open-source AI data centers Applications Bioinformatics Deepfake Earth sciences Finance Generative AI Art Audio Music Government Healthcare Mental health Industry Software development Translation Military Physics Projects Philosophy AI alignment Artificial consciousness The bitter lesson Chinese room Friendly AI Ethics Existential risk Turing test Uncanny valley Human\u2013AI interaction History Timeline Progress AI winter AI boom AI bubble Controversies Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal Google Gemini image generation controversy It's the Most Terrible Time of the Year Pause Giant AI Experiments Removal of Sam Altman from OpenAI Statement on AI Risk Tay (chatbot) Th\u00e9\u00e2tre D'op\u00e9ra Spatial Voiceverse NFT plagiarism scandal Glossary Glossary v t e Artificial intelligence ( AI ) is the capability of computational systems to perform tasks typically associated with human intelligence , such as learning , reasoning , problem-solving , perception , and decision-making .",
+      "evidence": "Part of a series on Artificial intelligence (AI) Major goals Artificial general intelligence Intelligent agent Recursive self-improvement Planning Computer vision General game playing Knowledge representation Natural language processing Robotics AI safety Approaches Machine learning Symbolic Deep learning Bayesian networks Evolutionary algorithms Hybrid intelligent systems Systems integration Open-source AI data centers Applications Bioinformatics Deepfake Earth sciences Finance Generative AI Art Audio Music Government Healthcare Mental health Industry Software development Translation Military Physics Projects Philosophy AI alignment Artificial consciousness The bitter lesson Chinese room Friendly AI Ethics Existential risk Turing test Uncanny valley Human\u2013AI interaction History Timeline Progress AI winter AI boom AI bubble Controversies Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal Google Gemini image generation controversy It's the Most Terrible Time of the Year Pause Giant AI Experiments Removal of Sam Altman from OpenAI Statement on AI Risk Tay (chatbot) Th\u00e9\u00e2tre D'op\u00e9ra Spatial Voiceverse NFT plagiarism scandal Glossary Glossary v t e Artificial intelligence ( AI ) is the capability of computational systems to perform tasks typically associated with human intelligence , such as learning , reasoning , problem-solving , perception , and decision-making .",
+      "source": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "claim": "It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+      "evidence": "It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+      "source": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "claim": "High-profile applications of AI include advanced web search engines (e.g., Google Search ); recommendation systems (used by YouTube , Amazon , and Netflix ); virtual assistants (e.g., Google Assistant , Siri , and Alexa ); autonomous vehicles (e.g., Waymo ); generative and creative tools (e.g., language models and AI art ); and superhuman play and analysis in strategy games (e.g., chess and Go ).",
+      "evidence": "High-profile applications of AI include advanced web search engines (e.g., Google Search ); recommendation systems (used by YouTube , Amazon , and Netflix ); virtual assistants (e.g., Google Assistant , Siri , and Alexa ); autonomous vehicles (e.g., Waymo ); generative and creative tools (e.g., language models and AI art ); and superhuman play and analysis in strategy games (e.g., chess and Go ).",
+      "source": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "claim": "However, many AI applications are not perceived as such: \"A lot of cutting-edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore .\"   Various subfields of AI research are centered around particular goals and the use of particular tools.",
+      "evidence": "However, many AI applications are not perceived as such: \"A lot of cutting-edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore .\"   Various subfields of AI research are centered around particular goals and the use of particular tools.",
+      "source": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "claim": "The traditional goals of AI research include learning, reasoning , knowledge representation , planning , natural language processing , and perception , as well as support for robotics .",
+      "evidence": "The traditional goals of AI research include learning, reasoning , knowledge representation , planning , natural language processing , and perception , as well as support for robotics .",
+      "source": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    }
+  ],
+  "https://en.wikipedia.org/wiki/Machine_learning": [
+    {
+      "claim": "For statistical learning in linguistics, see Statistical learning in language acquisition .",
+      "evidence": "For statistical learning in linguistics, see Statistical learning in language acquisition .",
+      "source": "https://en.wikipedia.org/wiki/Machine_learning"
+    },
+    {
+      "claim": "Part of a series on Machine learning and data mining Paradigms Supervised learning Unsupervised learning Semi-supervised learning Self-supervised learning Reinforcement learning Meta-learning Online learning Batch learning Curriculum learning Rule-based learning Neuro-symbolic AI Neuromorphic engineering Quantum machine learning Problems Classification Generative modeling Regression Clustering Dimensionality reduction Density estimation Anomaly detection Data cleaning AutoML Association rules Semantic analysis Structured prediction Feature engineering Feature learning Learning to rank Grammar induction Ontology learning Multimodal learning Supervised learning ( classification \u2022 regression ) Apprenticeship learning Decision trees Ensembles Bagging Boosting Random forest k -NN Linear regression Naive Bayes Artificial neural networks Logistic regression Perceptron Relevance vector machine (RVM) Support vector machine (SVM) Clustering BIRCH CURE Hierarchical k -means Fuzzy Expectation\u2013maximization (EM) DBSCAN OPTICS Mean shift Dimensionality reduction Factor analysis CCA ICA LDA NMF PCA PGD t-SNE SDL Structured prediction Graphical models Bayes net Conditional random field Hidden Markov Anomaly detection RANSAC k -NN Local outlier factor Isolation forest Neural networks Autoencoder Deep learning Feedforward neural network Recurrent neural network LSTM GRU ESN reservoir computing Boltzmann machine Restricted GAN Diffusion model SOM Convolutional neural network U-Net LeNet AlexNet DeepDream Neural field Neural radiance field Physics-informed neural networks Transformer Vision Mamba Spiking neural network Memtransistor Electrochemical RAM (ECRAM) Reinforcement learning Q-learning Policy gradient SARSA Temporal difference (TD) Multi-agent Self-play Learning with humans Active learning Crowdsourcing Human-in-the-loop Mechanistic interpretability RLHF Model diagnostics Coefficient of determination Confusion matrix Learning curve ROC curve Mathematical foundations Kernel machines Bias\u2013variance tradeoff Computational learning theory Empirical risk minimization Occam learning PAC learning Statistical learning VC theory Topological deep learning Journals and conferences AAAI ECML PKDD NeurIPS ICML ICLR IJCAI ML JMLR Related articles Glossary of artificial intelligence List of datasets for machine-learning research List of datasets in computer vision and image processing Outline of machine learning v t e Part of a series on Artificial intelligence (AI) Major goals Artificial general intelligence Intelligent agent Recursive self-improvement Planning Computer vision General game playing Knowledge representation Natural language processing Robotics AI safety Approaches Machine learning Symbolic Deep learning Bayesian networks Evolutionary algorithms Hybrid intelligent systems Systems integration Open-source AI data centers Applications Bioinformatics Deepfake Earth sciences Finance Generative AI Art Audio Music Government Healthcare Mental health Industry Software development Translation Military Physics Projects Philosophy AI alignment Artificial consciousness The bitter lesson Chinese room Friendly AI Ethics Existential risk Turing test Uncanny valley Human\u2013AI interaction History Timeline Progress AI winter AI boom AI bubble Controversies Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal Google Gemini image generation controversy It's the Most Terrible Time of the Year Pause Giant AI Experiments Removal of Sam Altman from OpenAI Statement on AI Risk Tay (chatbot) Th\u00e9\u00e2tre D'op\u00e9ra Spatial Voiceverse NFT plagiarism scandal Glossary Glossary v t e Machine learning ( ML ) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus perform tasks without explicit programming language instructions .",
+      "evidence": "Part of a series on Machine learning and data mining Paradigms Supervised learning Unsupervised learning Semi-supervised learning Self-supervised learning Reinforcement learning Meta-learning Online learning Batch learning Curriculum learning Rule-based learning Neuro-symbolic AI Neuromorphic engineering Quantum machine learning Problems Classification Generative modeling Regression Clustering Dimensionality reduction Density estimation Anomaly detection Data cleaning AutoML Association rules Semantic analysis Structured prediction Feature engineering Feature learning Learning to rank Grammar induction Ontology learning Multimodal learning Supervised learning ( classification \u2022 regression ) Apprenticeship learning Decision trees Ensembles Bagging Boosting Random forest k -NN Linear regression Naive Bayes Artificial neural networks Logistic regression Perceptron Relevance vector machine (RVM) Support vector machine (SVM) Clustering BIRCH CURE Hierarchical k -means Fuzzy Expectation\u2013maximization (EM) DBSCAN OPTICS Mean shift Dimensionality reduction Factor analysis CCA ICA LDA NMF PCA PGD t-SNE SDL Structured prediction Graphical models Bayes net Conditional random field Hidden Markov Anomaly detection RANSAC k -NN Local outlier factor Isolation forest Neural networks Autoencoder Deep learning Feedforward neural network Recurrent neural network LSTM GRU ESN reservoir computing Boltzmann machine Restricted GAN Diffusion model SOM Convolutional neural network U-Net LeNet AlexNet DeepDream Neural field Neural radiance field Physics-informed neural networks Transformer Vision Mamba Spiking neural network Memtransistor Electrochemical RAM (ECRAM) Reinforcement learning Q-learning Policy gradient SARSA Temporal difference (TD) Multi-agent Self-play Learning with humans Active learning Crowdsourcing Human-in-the-loop Mechanistic interpretability RLHF Model diagnostics Coefficient of determination Confusion matrix Learning curve ROC curve Mathematical foundations Kernel machines Bias\u2013variance tradeoff Computational learning theory Empirical risk minimization Occam learning PAC learning Statistical learning VC theory Topological deep learning Journals and conferences AAAI ECML PKDD NeurIPS ICML ICLR IJCAI ML JMLR Related articles Glossary of artificial intelligence List of datasets for machine-learning research List of datasets in computer vision and image processing Outline of machine learning v t e Part of a series on Artificial intelligence (AI) Major goals Artificial general intelligence Intelligent agent Recursive self-improvement Planning Computer vision General game playing Knowledge representation Natural language processing Robotics AI safety Approaches Machine learning Symbolic Deep learning Bayesian networks Evolutionary algorithms Hybrid intelligent systems Systems integration Open-source AI data centers Applications Bioinformatics Deepfake Earth sciences Finance Generative AI Art Audio Music Government Healthcare Mental health Industry Software development Translation Military Physics Projects Philosophy AI alignment Artificial consciousness The bitter lesson Chinese room Friendly AI Ethics Existential risk Turing test Uncanny valley Human\u2013AI interaction History Timeline Progress AI winter AI boom AI bubble Controversies Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal Google Gemini image generation controversy It's the Most Terrible Time of the Year Pause Giant AI Experiments Removal of Sam Altman from OpenAI Statement on AI Risk Tay (chatbot) Th\u00e9\u00e2tre D'op\u00e9ra Spatial Voiceverse NFT plagiarism scandal Glossary Glossary v t e Machine learning ( ML ) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus perform tasks without explicit programming language instructions .",
+      "source": "https://en.wikipedia.org/wiki/Machine_learning"
+    },
+    {
+      "claim": "Within a subdiscipline of machine learning, advances in the field of deep learning have allowed neural networks , a class of statistical algorithms, to surpass many previous machine learning approaches in performance.",
+      "evidence": "Within a subdiscipline of machine learning, advances in the field of deep learning have allowed neural networks , a class of statistical algorithms, to surpass many previous machine learning approaches in performance.",
+      "source": "https://en.wikipedia.org/wiki/Machine_learning"
+    },
+    {
+      "claim": "Statistics and mathematical optimisation (mathematical programming) methods compose the foundations of machine learning.",
+      "evidence": "Statistics and mathematical optimisation (mathematical programming) methods compose the foundations of machine learning.",
+      "source": "https://en.wikipedia.org/wiki/Machine_learning"
+    },
+    {
+      "claim": "Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning .",
+      "evidence": "Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning .",
+      "source": "https://en.wikipedia.org/wiki/Machine_learning"
+    }
+  ],
+  "https://en.wikipedia.org/wiki/Deep_learning": [
+    {
+      "claim": "Representing images on multiple layers of abstraction in deep learning  Part of a series on Artificial intelligence (AI) Major goals Artificial general intelligence Intelligent agent Recursive self-improvement Planning Computer vision General game playing Knowledge representation Natural language processing Robotics AI safety Approaches Machine learning Symbolic Deep learning Bayesian networks Evolutionary algorithms Hybrid intelligent systems Systems integration Open-source AI data centers Applications Bioinformatics Deepfake Earth sciences Finance Generative AI Art Audio Music Government Healthcare Mental health Industry Software development Translation Military Physics Projects Philosophy AI alignment Artificial consciousness The bitter lesson Chinese room Friendly AI Ethics Existential risk Turing test Uncanny valley Human\u2013AI interaction History Timeline Progress AI winter AI boom AI bubble Controversies Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal Google Gemini image generation controversy It's the Most Terrible Time of the Year Pause Giant AI Experiments Removal of Sam Altman from OpenAI Statement on AI Risk Tay (chatbot) Th\u00e9\u00e2tre D'op\u00e9ra Spatial Voiceverse NFT plagiarism scandal Glossary Glossary v t e In machine learning , deep learning ( DL ) focuses on utilizing multilayered neural networks to perform tasks such as classification , regression , and representation learning .",
+      "evidence": "Representing images on multiple layers of abstraction in deep learning  Part of a series on Artificial intelligence (AI) Major goals Artificial general intelligence Intelligent agent Recursive self-improvement Planning Computer vision General game playing Knowledge representation Natural language processing Robotics AI safety Approaches Machine learning Symbolic Deep learning Bayesian networks Evolutionary algorithms Hybrid intelligent systems Systems integration Open-source AI data centers Applications Bioinformatics Deepfake Earth sciences Finance Generative AI Art Audio Music Government Healthcare Mental health Industry Software development Translation Military Physics Projects Philosophy AI alignment Artificial consciousness The bitter lesson Chinese room Friendly AI Ethics Existential risk Turing test Uncanny valley Human\u2013AI interaction History Timeline Progress AI winter AI boom AI bubble Controversies Deepfake pornography Taylor Swift deepfake pornography controversy Grok sexual deepfake scandal Google Gemini image generation controversy It's the Most Terrible Time of the Year Pause Giant AI Experiments Removal of Sam Altman from OpenAI Statement on AI Risk Tay (chatbot) Th\u00e9\u00e2tre D'op\u00e9ra Spatial Voiceverse NFT plagiarism scandal Glossary Glossary v t e In machine learning , deep learning ( DL ) focuses on utilizing multilayered neural networks to perform tasks such as classification , regression , and representation learning .",
+      "source": "https://en.wikipedia.org/wiki/Deep_learning"
+    },
+    {
+      "claim": "The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data.",
+      "evidence": "The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data.",
+      "source": "https://en.wikipedia.org/wiki/Deep_learning"
+    },
+    {
+      "claim": "The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network.",
+      "evidence": "The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network.",
+      "source": "https://en.wikipedia.org/wiki/Deep_learning"
+    },
+    {
+      "claim": "Methods used can be supervised , semi-supervised or unsupervised .",
+      "evidence": "Methods used can be supervised , semi-supervised or unsupervised .",
+      "source": "https://en.wikipedia.org/wiki/Deep_learning"
+    },
+    {
+      "claim": "Some common deep learning network architectures include fully connected networks , deep belief networks , recurrent neural networks , convolutional neural networks , generative adversarial networks , transformers , and neural radiance fields .",
+      "evidence": "Some common deep learning network architectures include fully connected networks , deep belief networks , recurrent neural networks , convolutional neural networks , generative adversarial networks , transformers , and neural radiance fields .",
+      "source": "https://en.wikipedia.org/wiki/Deep_learning"
+    }
+  ],
+  "https://www.ibm.com/topics/artificial-intelligence": [
+    {
+      "claim": "| IBM What is artificial intelligence (AI)?",
+      "evidence": "| IBM What is artificial intelligence (AI)?",
+      "source": "https://www.ibm.com/topics/artificial-intelligence"
+    },
+    {
+      "claim": "By Cole Stryker , Eda Kavlakoglu What is AI?",
+      "evidence": "By Cole Stryker , Eda Kavlakoglu What is AI?",
+      "source": "https://www.ibm.com/topics/artificial-intelligence"
+    },
+    {
+      "claim": "Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+      "evidence": "Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
+      "source": "https://www.ibm.com/topics/artificial-intelligence"
+    },
+    {
+      "claim": "Applications and devices equipped with AI can see and identify objects.",
+      "evidence": "Applications and devices equipped with AI can see and identify objects.",
+      "source": "https://www.ibm.com/topics/artificial-intelligence"
+    },
+    {
+      "claim": "They can understand and respond to human language.",
+      "evidence": "They can understand and respond to human language.",
+      "source": "https://www.ibm.com/topics/artificial-intelligence"
+    }
+  ],
+  "https://www.britannica.com/technology/artificial-intelligence": [
+    {
+      "claim": "Learning Reasoning Problem solving Perception Language Methods and goals in AI Symbolic vs.",
+      "evidence": "Learning Reasoning Problem solving Perception Language Methods and goals in AI Symbolic vs.",
+      "source": "https://www.britannica.com/technology/artificial-intelligence"
+    },
+    {
+      "claim": "connectionist approaches Artificial general intelligence (AGI), applied AI, and cognitive simulation AI technology Machine learning Large language models and natural language processing (NLP) Autonomous vehicles Virtual assistants Risks Is artificial general intelligence (AGI) possible?",
+      "evidence": "connectionist approaches Artificial general intelligence (AGI), applied AI, and cognitive simulation AI technology Machine learning Large language models and natural language processing (NLP) Autonomous vehicles Virtual assistants Risks Is artificial general intelligence (AGI) possible?",
+      "source": "https://www.britannica.com/technology/artificial-intelligence"
+    },
+    {
+      "claim": "Please refer to the appropriate style manual or other sources if you have any questions.",
+      "evidence": "Please refer to the appropriate style manual or other sources if you have any questions.",
+      "source": "https://www.britannica.com/technology/artificial-intelligence"
+    },
+    {
+      "claim": "Select Citation Style MLA APA Chicago Manual of Style Copy Citation Share Share Share to social media Facebook X URL https://www.britannica.com/technology/artificial-intelligence Feedback External Websites Feedback Corrections?",
+      "evidence": "Select Citation Style MLA APA Chicago Manual of Style Copy Citation Share Share Share to social media Facebook X URL https://www.britannica.com/technology/artificial-intelligence Feedback External Websites Feedback Corrections?",
+      "source": "https://www.britannica.com/technology/artificial-intelligence"
+    },
+    {
+      "claim": "External Websites National Center for Biotechnology Information - PubMed Central - The rise of artificial intelligence in healthcare applications Lifewire - What is artificial intelligence?",
+      "evidence": "External Websites National Center for Biotechnology Information - PubMed Central - The rise of artificial intelligence in healthcare applications Lifewire - What is artificial intelligence?",
+      "source": "https://www.britannica.com/technology/artificial-intelligence"
+    }
+  ]
+}

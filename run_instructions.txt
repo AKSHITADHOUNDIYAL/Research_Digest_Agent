@@ -1,0 +1,39 @@
+STEP 1: Install dependencies
+pip install -r requirements.txt
+
+If pip does not work:
+python -m pip install -r requirements.txt
+
+--------------------------------------
+
+STEP 2: Add input sources
+Edit file:
+data/sample_urls.txt
+
+Add at least 5 URLs 
+
+--------------------------------------
+
+STEP 3: Run the project
+python main.py
+
+If Python is not recognized:
+<full-python-path> main.py
+
+--------------------------------------
+
+STEP 4: View output
+Check folder:
+output/
+
+Files generated:
+- digest.md
+- sources.json
+
+--------------------------------------
+
+STEP 5: Run tests
+python -m pytest
+
+Expected output:
+All tests should pass
